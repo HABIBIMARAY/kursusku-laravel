@@ -1,0 +1,900 @@
+/* =========================================
+   KURSUSKU - IDENTITAS WEBSITE
+   Navy, Blue, Cyan
+========================================= */
+
+:root {
+    --navy: #0f172a;
+    --navy-light: #172554;
+    --blue: #0284c7;
+    --blue-dark: #0369a1;
+    --cyan: #38bdf8;
+    --cyan-light: #e0f2fe;
+    --white: #ffffff;
+    --background: #f4f7fb;
+    --text: #172033;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    width: 86%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    padding: 19px 0;
+    border-bottom: 1px solid #263b59;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.brand-logo {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    color: white;
+    font-size: 26px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(2, 132, 199, .3);
+}
+
+.brand h2 {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.brand span {
+    display: block;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.milestone {
+    padding: 9px 18px;
+    border: 1px solid var(--blue);
+    border-radius: 30px;
+    color: var(--cyan);
+    font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #172554;
+    border-bottom: 1px solid #263b59;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 62px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 34px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--cyan);
+}
+
+.nav-button {
+    background: var(--blue);
+    color: white;
+    padding: 12px 23px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-button:hover {
+    background: var(--cyan);
+    color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 30%, rgba(2, 132, 199, .16), transparent 30%),
+        linear-gradient(120deg, #0f172a, #142b4c);
+    color: white;
+    padding: 85px 0;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(56, 189, 248, .12);
+    border-radius: 50%;
+    right: -130px;
+    top: -150px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.hero-text h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.13;
+    margin: 23px 0;
+    letter-spacing: -2px;
+}
+
+.hero-text h1 span {
+    color: var(--cyan);
+}
+
+.hero-text>p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 570px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-block;
+    padding: 15px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--blue), #0ea5e9);
+    color: white;
+    box-shadow: 0 8px 24px rgba(2, 132, 199, .25);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(2, 132, 199, .35);
+}
+
+.btn-outline {
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
+
+.btn-outline:hover {
+    background: var(--cyan);
+    color: var(--navy);
+}
+
+/* INFORMASI HERO */
+
+.hero-info {
+    display: flex;
+    gap: 38px;
+    margin-top: 38px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(148, 163, 184, .25);
+}
+
+.hero-info h3 {
+    color: var(--cyan);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.hero-info span {
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+/* VISUAL KURSUSKU */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.visual-card {
+    position: relative;
+    width: 100%;
+    max-width: 490px;
+    height: 410px;
+    overflow: hidden;
+    border: 1px solid rgba(56, 189, 248, .65);
+    border-radius: 25px;
+    background:
+        radial-gradient(circle at center, #164e78, #10243f 72%);
+    box-shadow: 0 0 45px rgba(2, 132, 199, .18);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-circle {
+    position: absolute;
+    border: 1px solid rgba(56, 189, 248, .25);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 260px;
+    height: 260px;
+    top: 45px;
+    right: 50px;
+}
+
+.circle-two {
+    width: 180px;
+    height: 180px;
+    bottom: 55px;
+    left: 45px;
+}
+
+.code-icon {
+    position: relative;
+    z-index: 2;
+    width: 120px;
+    height: 120px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 40px rgba(2, 132, 199, .35);
+    transform: rotate(-7deg);
+}
+
+.code-icon span {
+    color: white;
+    font-size: 43px;
+    font-weight: 800;
+    transform: rotate(7deg);
+}
+
+.visual-title {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-top: 27px;
+}
+
+.visual-title span {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.visual-title h2 {
+    font-size: 37px;
+    letter-spacing: 4px;
+    margin: 9px 0;
+    color: white;
+}
+
+.visual-title p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.visual-label {
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background: var(--blue);
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    font-size: 12px;
+}
+
+/* JUDUL SECTION */
+
+.mvc-section,
+.program-section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading span {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* MVC CARD */
+
+.mvc-grid,
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.mvc-card,
+.program-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: .3s;
+}
+
+.mvc-card:hover,
+.program-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--cyan);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, .08);
+}
+
+.mvc-icon,
+.program-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    background: var(--cyan-light);
+    color: var(--blue);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+
+.mvc-card h3,
+.program-card h3 {
+    font-size: 19px;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.mvc-card p,
+.program-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PROGRAM */
+
+.program-section {
+    background: #eaf2fa;
+}
+
+.program-icon {
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+}
+
+.program-card span {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 8px 13px;
+    background: var(--cyan-light);
+    color: var(--blue-dark);
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* PENDAFTARAN */
+
+.register-section {
+    padding: 65px 0;
+    color: white;
+    background:
+        radial-gradient(circle at 90% 20%, rgba(56, 189, 248, .18), transparent 30%),
+        var(--navy);
+}
+
+.register-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.register-content h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.register-content p {
+    max-width: 600px;
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 28px 0;
+    background: #080f1d;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.footer p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .mvc-grid,
+    .program-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+    }
+
+    .brand h2 {
+        font-size: 19px;
+    }
+
+    .milestone {
+        font-size: 10px;
+        padding: 8px 12px;
+    }
+
+    .nav-content {
+        min-height: 65px;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 39px;
+    }
+
+    .hero-info {
+        gap: 18px;
+    }
+
+    .hero-info h3 {
+        font-size: 13px;
+    }
+
+    .hero-info span {
+        font-size: 10px;
+    }
+
+    .visual-card {
+        height: 340px;
+    }
+
+    .visual-title h2 {
+        font-size: 28px;
+    }
+
+    .mvc-grid,
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .register-content,
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .register-content h2 {
+        font-size: 25px;
+    }
+}
+
+/* =====================================
+   KURSUSKU - HALAMAN PENDAFTARAN
+===================================== */
+
+.registration-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(2, 132, 199, .12), transparent 30%),
+        linear-gradient(135deg, #0f172a, #142b49);
+    color: #f8fafc;
+}
+
+.registration-header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.registration-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.registration-logo {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(2, 132, 199, .3);
+}
+
+.registration-brand h2 {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.registration-brand span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.registration-home {
+    text-decoration: none;
+    color: #7dd3fc;
+    border: 1px solid #0284c7;
+    border-radius: 30px;
+    padding: 10px 17px;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.registration-home:hover {
+    background: #0284c7;
+    color: white;
+}
+
+.registration-main {
+    width: 100%;
+    max-width: 1050px;
+    margin: 40px auto 0;
+    padding: 0 25px 30px;
+}
+
+.registration-card {
+    background: #111f35;
+    border: 1px solid #285477;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+}
+
+.registration-card-header {
+    padding: 35px;
+    background: linear-gradient(120deg, #173b5d, #10243f);
+    border-bottom: 1px solid #285477;
+}
+
+.registration-label {
+    display: inline-block;
+    background: #075985;
+    color: #bae6fd;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.registration-card-header h1 {
+    color: #f8fafc;
+    font-size: 32px;
+    margin: 18px 0 10px;
+}
+
+.registration-card-header p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.registration-form {
+    padding: 35px;
+}
+
+.form-group {
+    margin-bottom: 27px;
+}
+
+.form-group label {
+    display: block;
+    color: #e0f2fe;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 58px;
+    padding: 0 16px;
+    border: 1px solid #365875;
+    border-radius: 12px;
+    background: #0c192b;
+    color: #f8fafc;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.form-group input::placeholder {
+    color: #7890a8;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, .12);
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select option {
+    background: #111f35;
+    color: white;
+}
+
+.registration-divider {
+    height: 1px;
+    background: #29415e;
+    margin: 32px 0;
+}
+
+.registration-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.registration-back {
+    display: inline-block;
+    text-decoration: none;
+    color: #38bdf8;
+    border: 1px solid #0284c7;
+    border-radius: 10px;
+    padding: 15px 22px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.registration-back:hover {
+    background: #0284c7;
+    color: white;
+}
+
+.registration-submit {
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0284c7, #0ea5e9);
+    color: white;
+    padding: 17px 25px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.registration-submit:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+}
+
+.registration-footer {
+    padding: 35px 10px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.registration-footer strong {
+    color: #38bdf8;
+    font-size: 16px;
+}
+
+.registration-footer span,
+.registration-footer small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* RESPONSIVE PENDAFTARAN */
+
+@media (max-width: 600px) {
+    .registration-header {
+        padding: 18px;
+    }
+
+    .registration-brand h2 {
+        font-size: 17px;
+    }
+
+    .registration-brand span {
+        font-size: 9px;
+    }
+
+    .registration-home {
+        font-size: 10px;
+        padding: 9px 11px;
+    }
+
+    .registration-main {
+        margin-top: 20px;
+        padding: 0 15px 25px;
+    }
+
+    .registration-card-header,
+    .registration-form {
+        padding: 24px 20px;
+    }
+
+    .registration-card-header h1 {
+        font-size: 24px;
+    }
+
+    .registration-card-header p {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 52px;
+        font-size: 13px;
+    }
+
+    .registration-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .registration-back,
+    .registration-submit {
+        text-align: center;
+        width: 100%;
+    }
+}
